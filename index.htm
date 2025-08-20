@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B-MAP TECHNOLOGIES</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header img {
+            width: 120px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        nav {
+            background: #005f87;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #0077b6;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 5px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .service-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+        }
+        /* Responsive for Mobile */
+        @media (max-width: 768px) {
+            .services {
+                grid-template-columns: 1fr;
+            }
+            header img {
+                width: 90px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- ✅ Company Logo -->
+        <img src="amit.jpeg" alt="B-MAP TECHNOLOGIES Logo">
+        <h1>B-MAP TECHNOLOGIES</h1>
+        <p>Desktop & Laptop Sales | Repairs | CCTV & Biometric Installations</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            At <b>B-MAP TECHNOLOGIES</b>, we specialize in providing reliable and affordable 
+            desktop and laptop sales, repair services, CCTV installations, and biometric systems. 
+            With expert technicians and quality service, we ensure customer satisfaction 
+            for both home and business solutions.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>🖥 Desktop Sales & Repair</h3>
+                <p>We sell new desktops and provide expert repair services for all brands.</p>
+            </div>
+            <div class="service-card">
+                <h3>💻 Laptop Sales & Repair</h3>
+                <p>Wide range of laptops available, along with repair solutions for hardware and software issues.</p>
+            </div>
+            <div class="service-card">
+                <h3>📹 CCTV Installation</h3>
+                <p>Secure your home or office with advanced CCTV surveillance solutions.</p>
+            </div>
+            <div class="service-card">
+                <h3>🔐 Biometric Systems</h3>
+                <p>We install biometric devices for attendance and security management.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2>Contact Us</h2>
+        <p><b>Email:</b> amit.bmaptechnologies@outlook.com</p>
+        <p><b>Mobile:</b> 8442997497 / 8017308312</p>
+        <p><b>Address:</b> Bijoy Complex, Agarpara, East Station Road, Near Agarpara Post Office</p>
+    </section>
+
+    <footer>
+        <p>© 2025 B-MAP TECHNOLOGIES | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
